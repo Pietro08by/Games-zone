@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone | Universo Gamer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+    <a href="#inicio" class="logo">GAME<span>ZONE</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        ☰
+    </button>
+
+    <nav class="nav" id="nav">
+        <a href="#inicio">Início</a>
+        <a href="#jogos">Jogos</a>
+        <a href="#categorias">Categorias</a>
+        <a href="#favoritos">Favoritos</a>
+        <a href="#sobre">Sobre</a>
+    </nav>
+
+    <a href="#jogos" class="header-btn">Explorar</a>
+</header>
+
+<section class="hero" id="inicio">
+    <div class="hero-content">
+
+        <span class="tag">🎮 SEU UNIVERSO GAMER</span>
+
+        <h1>
+            ENTRE NO<br>
+            MUNDO DOS <span>JOGOS</span>
+        </h1>
+
+        <p>
+            Descubra novos universos, explore aventuras incríveis
+            e encontre seus próximos jogos favoritos.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#jogos" class="btn-primary">Explorar jogos</a>
+            <a href="#sobre" class="btn-outline">Saiba mais</a>
+        </div>
+
+        <div class="hero-stats">
+            <div>
+                <strong>06+</strong>
+                <span>Jogos em destaque</span>
+            </div>
+
+            <div>
+                <strong>04</strong>
+                <span>Categorias</span>
+            </div>
+
+            <div>
+                <strong>100%</strong>
+                <span>Universo gamer</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="games-section" id="jogos">
+
+    <div class="section-title">
+        <span>ESCOLHA SUA AVENTURA</span>
+        <h2>Jogos em destaque</h2>
+        <p>Encontre seu próximo jogo favorito.</p>
+    </div>
+
+    
+    <div class="search-box">
+        <span>🔍</span>
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Pesquisar jogos..."
+            aria-label="Pesquisar jogos"
+        >
+    </div>
+
+    
+    <div class="filter-buttons">
+
+        <button class="filter-btn active" data-filter="todos">
+            Todos
+        </button>
+
+        <button class="filter-btn" data-filter="ação">
+            Ação
+        </button>
+
+        <button class="filter-btn" data-filter="aventura">
+            Aventura
+        </button>
+
+        <button class="filter-btn" data-filter="corrida">
+            Corrida
+        </button>
+
+        <button class="filter-btn" data-filter="estratégia">
+            Estratégia
+        </button>
+
+    </div>
+
+    
+    <div class="games-grid" id="gamesGrid">
+
+        <article class="game-card"
+            data-category="ação"
+            data-name="Valorant"
+            data-description="Entre em batalhas táticas, escolha seus agentes e enfrente adversários em partidas competitivas."
+            data-link="https://playvalorant.com/pt-br/"
+            data-image="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900">
+
+            <div class="game-image">
+                <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=900" alt="Setup gamer">
+                <span class="game-category">AÇÃO</span>
+                <button class="favorite-btn" aria-label="Adicionar Valorant aos favoritos">♡</button>
+            </div>
+
+            <div class="game-info">
+                <h3>Valorant</h3>
+                <p>Entre em batalhas estratégicas e mostre suas habilidades.</p>
+                <button class="details-btn">Ver detalhes ↗</button>
+            </div>
+        </article>
+
+        <article class="game-card"
+            data-category="aventura"
+            data-name="Minecraft"
+            data-description="Construa seu próprio mundo, explore cavernas e descubra infinitas possibilidades."
+            data-link="https://www.minecraft.net/pt-br"
+            data-image="https://images.unsplash.com/photo-1603481546238-487240415921?w=900">
+
+            <div class="game-image">
+                <img src="https://images.unsplash.com/photo-1603481546238-487240415921?w=900" alt="Controle de videogame">
+                <span class="game-category">AVENTURA</span>
+                <button class="favorite-btn" aria-label="Adicionar Minecraft aos favoritos">♡</button>
+            </div>
+
+            <div class="game-info">
+                <h3>Minecraft</h3>
+                <p>Construa seu próprio mundo e explore possibilidades infinitas.</p>
+                <button class="details-btn">Ver detalhes ↗</button>
+            </div>
+        </article>
+
+        <article class="game-card"
+            data-category="corrida"
+            data-name="Need for Speed"
+            data-description="Prepare seu carro, acelere nas pistas e enfrente desafios de velocidade."
+            data-link="https://www.ea.com/pt-br/games/need-for-speed"
+            data-image="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900">
+
+            <div class="game-image">
+                <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?w=900" alt="Ambiente gamer">
+                <span class="game-category">CORRIDA</span>
+                <button class="favorite-btn" aria-label="Adicionar Need for Speed aos favoritos">♡</button>
+            </div>
+
+            <div class="game-info">
+                <h3>Need for Speed</h3>
+                <p>Velocidade, adrenalina e desafios nas pistas.</p>
+                <button class="details-btn">Ver detalhes ↗</button>
+            </div>
+        </article>
+
+        <article class="game-card"
+            data-category="estratégia"
+            data-name="League of Legends"
+            data-description="Monte estratégias, escolha seus campeões e enfrente equipes em grandes batalhas."
+            data-link="https://www.leagueoflegends.com/pt-br/"
+            data-image="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=900">
+
+            <div class="game-image">
+                <img src="https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?w=900" alt="Jogos eletrônicos">
+                <span class="game-category">ESTRATÉGIA</span>
+                <button class="favorite-btn" aria-label="Adicionar League of Legends aos favoritos">♡</button>
+            </div>
+
+            <div class="game-info">
+                <h3>League of Legends</h3>
+                <p>Monte estratégias e enfrente equipes em grandes batalhas.</p>
+                <button class="details-btn">Ver detalhes ↗</button>
+            </div>
+        </article>
+
+        <article class="game-card"
+            data-category="ação"
+            data-name="Fortnite"
+            data-description="Entre em uma ilha, encontre equipamentos e lute para conquistar a vitória."
+            data-link="https://www.fortnite.com/"
+            data-image="https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=900">
+
+            <div class="game-image">
+                <img src="https://images.unsplash.com/photo-1560253023-3ec5d502959f?w=900" alt="Computador gamer">
+                <span class="game-category">AÇÃO</span>
+                <button class="favorite-btn" aria-label="Adicionar Fortnite aos favoritos">♡</button>
+            </div>
+
+            <div class="game-info">
+                <h3>Fortnite</h3>
+                <p>Entre em batalhas e lute para conquistar a vitória.</p>
+                <button class="details-btn">Ver detalhes ↗</button>
+            </div>
+        </article>
+
+        <article class="game-card"
+            data-category="aventura"
+            data-name="GTA V"
+            data-description="Explore uma cidade aberta, complete missões e viva aventuras em um mundo de possibilidades."
+            data-link="https://www.rockstargames.com/gta-v"
+            data-image="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900">
+
+            <div class="game-image">
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=900" alt="Cidade iluminada à noite">
+                <span class="game-category">AVENTURA</span>
+                <button class="favorite-btn" aria-label="Adicionar GTA V aos favoritos">♡</button>
+            </div>
+
+            <div class="game-info">
+                <h3>GTA V</h3>
+                <p>Explore uma cidade aberta e viva grandes aventuras.</p>
+                <button class="details-btn">Ver detalhes ↗</button>
+            </div>
+        </article>
+
+    </div>
+
+    <p id="noResults" class="no-results" hidden>
+        Nenhum jogo encontrado. Tente outra pesquisa!
+    </p>
+
+</section>
+
+
+<section class="categories" id="categorias">
+
+    <div class="section-title">
+        <span>ENCONTRE SEU ESTILO</span>
+        <h2>Explore categorias</h2>
+        <p>Escolha o tipo de aventura que combina com você.</p>
+    </div>
+
+    <div class="category-grid">
+
+        <button class="category-box" data-category-filter="ação">
+            <span>⚔️</span>
+            <h3>Ação</h3>
+            <p>Desafios e adrenalina</p>
+        </button>
+
+        <button class="category-box" data-category-filter="aventura">
+            <span>🗺️</span>
+            <h3>Aventura</h3>
+            <p>Explore novos mundos</p>
+        </button>
+
+        <button class="category-box" data-category-filter="corrida">
+            <span>🏎️</span>
+            <h3>Corrida</h3>
+            <p>Velocidade máxima</p>
+        </button>
+
+        <button class="category-box" data-category-filter="estratégia">
+            <span>🧠</span>
+            <h3>Estratégia</h3>
+            <p>Use sua inteligência</p>
+        </button>
+
+    </div>
+</section>
+
+
+<section class="favorites-section" id="favoritos">
+    <div class="section-title">
+        <span>SUA COLEÇÃO</span>
+        <h2>Meus favoritos ❤️</h2>
+        <p>Os jogos que você escolheu guardar.</p>
+    </div>
+
+    <div class="favorites-grid" id="favoritesGrid">
+        <p class="empty-favorites">
+            Você ainda não adicionou jogos aos favoritos.
+        </p>
+    </div>
+</section>
+
+
+<section class="about" id="sobre">
+
+    <div class="about-content">
+        <span class="tag">SOBRE A GAMEZONE</span>
+
+        <h2>
+            Mais que jogos.<br>
+            <span>Uma experiência.</span>
+        </h2>
+    </div>
+
+    <p>
+        A GameZone é um espaço dedicado aos apaixonados por
+        jogos eletrônicos. Nosso objetivo é apresentar jogos
+        incríveis e conectar pessoas ao universo gamer.
+    </p>
+
+</section>
+
+
+<footer>
+    <a href="#inicio" class="logo">GAME<span>ZONE</span></a>
+
+    <p>© <span id="year"></span> GameZone - Todos os direitos reservados.</p>
+
+    <p>Feito para quem ama jogar 🎮</p>
+</footer>
+
+
+<div class="modal" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+
+    <div class="modal-content">
+        <button class="modal-close" id="modalClose" aria-label="Fechar">×</button>
+
+        <img id="modalImage" src="" alt="">
+
+        <div class="modal-info">
+            <span id="modalCategory" class="tag"></span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <a id="modalLink" class="btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+                Conhecer jogo ↗
+            </a>
+        </div>
+    </div>
+
+</div>
+
+
+<button id="backToTop" aria-label="Voltar ao topo">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
